@@ -697,7 +697,6 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ### Previous Appointments
 
 - Associate Editor of Chemistry of Materials, ACS Publications, 2018 - 2025
-- Session Chair, “Advancing Atomic Scale Processing Through Novel Sources and Pulsing Methods,” AVS 72nd International Symposium and Exhibition, 2026, Pittsburgh, PA
 - Chair, International Conference ALD/ALE 2025, 2025
 - Visiting Consulting Professor, SK hynix, 2021-2022
 - Chair, Workshop on Area Selective Deposition, 2023
