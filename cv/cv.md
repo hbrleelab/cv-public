@@ -14,8 +14,8 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Highlights
 
-- Ph.D at POSTECH, Republic of Korea (’09), Postdoc at Stanford, USA (’10-’13), Assistant Prof. (’13-’17) & Associate Professor (’17-’22) & Professor (’22-’26.8) at Incheon National University, Republic of Korea
-- 148 published papers, 11833 citations, 58 h-index, 43 granted patents, 13 pending patents
+- Ph.D at POSTECH, Republic of Korea (’09), Postdoc at Stanford, USA (’10-’13), Assistant Prof. (’13-’17) & Associate Professor (’17-’22) & Professor (’22-’26.8) at Incheon National University, Republic of Korea, and Professor at UNIST, Republic of Korea (Sep ’26-present)
+- 148 published papers, 12257 citations, 60 h-index, 43 granted patents, 13 pending patents
 - Executive Editor of Chemistry of Materials (Sep ’25-present) and Associate Editor (Jan ’18-Aug ‘25)
 - [Google Scholar](https://scholar.google.com/citations?user=OiDbRewAAAAJ&hl=ko) · [ORCID](https://orcid.org/0000-0002-0097-6738)
 
@@ -35,7 +35,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ## Academic & Professional Appointments
 
 - Professor, Graduate School of Semiconductor Materials & Devices Engineering, Ulsan National Institute of Science and Technology (UNIST), Republic of Korea
-    - Period: Starting 9/2026
+    - Period: 9/2026 - present
 - Professor, Department of Materials Science & Engineering, Incheon National University, Republic of Korea
     - Period: 2/2022 - 8/2026
 - Executive Editor, Chemistry of Materials, American Chemical Society Publications, USA
@@ -43,7 +43,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 - Associate Editor, Chemistry of Materials, American Chemical Society Publications, USA
     - Period: 1/2018 - 8/2025
 - Consulting Professor, SK hynix, Republic of Korea
-    - Period: Starting 3/2026
+    - Period: 3/2026 - present
 - Visiting Professor, Department of Chemical Engineering, Stanford University, USA
     - Period: 2/2024 - 3/2026
 - Consulting Professor, SK hynix, Republic of Korea
@@ -223,7 +223,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ## Journal Articles
 
 
-### SCI & SCIE (148 published, 6 submitted, 11833 citations, 58 h-index)
+### SCI & SCIE (148 published, 6 submitted, 12257 citations, 60 h-index)
 
 1. “Y-Doping and Oxygen Vacancies-Driven Ferroelectricity in Hf<sub>x</sub>Y<sub>y</sub>O<sub>z</sub>: from Machine-learning Design to Atomic-scale Stoichiometry Control,” Ngoc Le Trinh, Minhyeok Lee, Dong-In Han, Zunair Masroor, Nayoung Lee, Byungchan Lee, Sanh Vo Thi, Joondong Kim, Youngho Kang, Min Hyuk Park, and Han-Bo-Ram Lee*, submitted to **Advanced Functional Materials**, [Corresponding author] 
 2. “Experimentally Grounded Machine Learning of Precursor–Surface–Reactant Chemistry in Atomic Layer Deposition,” Bonwook Gu, Ngoc Le Trinh, Zunair Masroor, Minhyeok Lee, and Han-Bo-Ram Lee*, submitted to **npj Computational Materials**, [Corresponding author] 
