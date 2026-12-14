@@ -15,7 +15,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ## Highlights
 
 - Ph.D at POSTECH, Republic of Korea (’09), Postdoc at Stanford, USA (’10-’13), Assistant Prof. (’13-’17) & Associate Professor (’17-’22) & Professor (’22-’26.8) at Incheon National University, Republic of Korea, and Professor at UNIST, Republic of Korea (Sep ’26-present)
-- 148 published papers, 12257 citations, 60 h-index, 43 granted patents, 13 pending patents
+- 149 published papers, 12257 citations, 60 h-index, 43 granted patents, 13 pending patents
 - Executive Editor of Chemistry of Materials (Sep ’25-present) and Associate Editor (Jan ’18-Aug ‘25)
 - [Google Scholar](https://scholar.google.com/citations?user=OiDbRewAAAAJ&hl=ko) · [ORCID](https://orcid.org/0000-0002-0097-6738)
 
@@ -223,14 +223,14 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ## Journal Articles
 
 
-### SCI & SCIE (148 published, 6 submitted, 12257 citations, 60 h-index)
+### SCI & SCIE (149 published, 5 submitted, 12257 citations, 60 h-index)
 
 1. “Y-Doping and Oxygen Vacancies-Driven Ferroelectricity in Hf<sub>x</sub>Y<sub>y</sub>O<sub>z</sub>: from Machine-learning Design to Atomic-scale Stoichiometry Control,” Ngoc Le Trinh, Minhyeok Lee, Dong-In Han, Zunair Masroor, Nayoung Lee, Byungchan Lee, Sanh Vo Thi, Joondong Kim, Youngho Kang, Min Hyuk Park, and Han-Bo-Ram Lee*, submitted to **Advanced Functional Materials**, [Corresponding author] 
 2. “Experimentally Grounded Machine Learning of Precursor–Surface–Reactant Chemistry in Atomic Layer Deposition,” Bonwook Gu, Ngoc Le Trinh, Zunair Masroor, Minhyeok Lee, and Han-Bo-Ram Lee*, submitted to **npj Computational Materials**, [Corresponding author] 
-3. “Dual-Function Aminosilane and Ozone Chemistry for Integrated Area-Selective SiO<sub>2</sub> Deposition and Area-Selective Ru Etching,” Summal Zoha, Sumaira Yasmeen, Chi Thang Nguyen, Zunair Masroor, Bonwook Gu, Youngho Kang, and Han-Bo-Ram Lee*, under revision in **ACS Applied Nano Materials**, [Corresponding author] 
-4. “Oxidant-Driven Modulation of Interfacial Oxidation and Electrical Properties of HfO<sub>2</sub> on TiN by ALD,” Aravind H. Patil†, Byungchan Lee†, Sumin An, Seoung Won Shim, Wonjoong Kim, Minhyeok Lee, Sanh Vo Thi, Joondong Kim, Youngho Kang, and Han-Bo-Ram Lee*, submitted to **Journal of Materials Chemistry C**, †Equal contribution, [Corresponding author] 
-5. “Atomic-Layer Sequence Engineering for Thermally Robust Ultrathin High-k Dielectrics,” Byung-Ha Kwak, Ngoc Le Trinh, Yea-Ji Kim, Wonjoong Kim, Hyun-Mi Kim, Han-Bo-Ram Lee, and Il-Kwon Oh*, submitted to **Applied Surface Science**, [Co-author]
-6. “Orientation-controlled Area-selective Deposition of Near-single-grain Ruthenium Interconnects,” Eun-Hyoung Cho*, Dongmin Kim, Iaan Cho, Bonggeun Shong, Kyeongmin Min, and Han-Bo-Ram Lee, submitted to **Nature Nanotechnology**, [Co-author]
+3. “Oxidant-Driven Modulation of Interfacial Oxidation and Electrical Properties of HfO<sub>2</sub> on TiN by ALD,” Aravind H. Patil†, Byungchan Lee†, Sumin An, Seoung Won Shim, Wonjoong Kim, Minhyeok Lee, Sanh Vo Thi, Joondong Kim, Youngho Kang, and Han-Bo-Ram Lee*, submitted to **Journal of Materials Chemistry C**, †Equal contribution, [Corresponding author] 
+4. “Atomic-Layer Sequence Engineering for Thermally Robust Ultrathin High-k Dielectrics,” Byung-Ha Kwak, Ngoc Le Trinh, Yea-Ji Kim, Wonjoong Kim, Hyun-Mi Kim, Han-Bo-Ram Lee, and Il-Kwon Oh*, submitted to **Applied Surface Science**, [Co-author]
+5. “Orientation-controlled Area-selective Deposition of Near-single-grain Ruthenium Interconnects,” Eun-Hyoung Cho*, Dongmin Kim, Iaan Cho, Bonggeun Shong, Kyeongmin Min, and Han-Bo-Ram Lee, submitted to **Nature Nanotechnology**, [Co-author]
+6. “Dual-Function Aminosilane and Ozone Chemistry for Integrated Area-Selective SiO<sub>2</sub> Deposition and Area-Selective Ru Etching toward Self-Aligned Interconnect Patterning,” Summal Zoha, Sumaira Yasmeen, Chi Thang Nguyen, Zunair Masroor, Bonwook Gu, Youngho Kang, and Han-Bo-Ram Lee*, **ACS Applied Nano Materials**, online published, 12/14/2026, https://doi.org/10.1021/acsanm.6c04659, [Corresponding author] 
 7. “Atomic Layer Deposition of Titanium Oxynitride: Reactant-Dependent Ligand Removal and Oxygen Incorporation,” Yoonseo Choi, Ngoc Le Trinh, Byungchan Lee, Hyewon Park, and Han-Bo-Ram Lee*, **Journal of Physical Chemistry C**, online published, 11/30/2026, https://doi.org/10.1021/acs.jpcc.6c04044, [Corresponding author] 
 8. “Deep-Learning-Accelerated Dopant Selection for High-k HfO<sub>2</sub> Dielectrics: A Disorder-Resolved Study of Y, Si, and Al,” Zunair Masroor, Bonwook Gu, Wonjoong Kim, Ngoc Le Trinh, Summal Zoha, and Han-Bo-Ram Lee*, **Journal of Physical Chemistry C**, online published, 10/23/2026, https://doi.org/10.1021/acs.jpcc.6c05599, [Corresponding author] 
 9. “Transparent and Photovoltaic Water–Semiconductor Interface for Ultra-Low-Light Omnidirectional Photodetection,” Sanh Vo Thi, Malkeshkumar Patel, Sourov Hossain, Md Arifur Rahman Barno, Ngoc Le Trinh, Han-Bo-Ram Lee, Yu Kwon Kim*, and Joondong Kim*, **Energy & Environmental Materials**, e70500, online published, 8/18/2026, https://doi.org/10.1002/eem2.70500, [Co-author]
