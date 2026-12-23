@@ -395,7 +395,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 2. Woojin Lee, Han-Bo-Ram Lee, Sanghoon Ahn, Ik Su Kim, Sumaira Yasmeen, Byung Kook Ko, Bonwook Gu, “Method for Fabricating Semiconductor Device,” 10-3015198, 9/1/2026 (with Samsung Electronics)
 3. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Tae Hwan Lim, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method and Method of Manufacturing Electronic Device Using the Same,” 10-2981295, 6/18/2026
 4. Eun-Hyoung Cho, Sunghee Lee, Jung Yup Lee, Han-Bo-Ram Lee, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” KR 10-2960910, 4/29/2026 (with Samsung Electronics)
-5. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Tae Hwan Lim, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method and Method of Manufacturing Electronic Device Using the Same,” US 12,604,681, 4/14/2026
+5. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Sung Hwan Jo, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method and Manufacturing Method of Electronic Device Applying the Same,” US 12,604,681, 4/14/2026
 6. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Tae Hwan Lim, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method and Method of Manufacturing Electronic Device Using the Same,” US 12,540,395, 2/3/2026
 7. Han-Bo-Ram Lee, Summal Zoha, “Area Selective Deposition of HfO<sub>2</sub> ALD on Metal, Oxide, and Nitride Using Inhibitor,” TW I911702, 1/11/2026
 8. Han-Bo-Ram Lee, Summal Zoha, “Selective Thin Film Deposition Method Using Area-Selective Atomic Layer Deposition Method, and Substrates Having Thin Films Selectively Formed Thereon,” JP 7793870, 12/22/2025
