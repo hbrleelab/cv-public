@@ -15,7 +15,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ## Highlights
 
 - Ph.D at POSTECH, Republic of Korea (’09), Postdoc at Stanford, USA (’10-’13), Assistant Prof. (’13-’17) & Associate Professor (’17-’22) & Professor (’22-’26.8) at Incheon National University, Republic of Korea, and Professor at UNIST, Republic of Korea (Sep ’26-present)
-- 149 published papers, 12257 citations, 60 h-index, 53 granted patents, 23 pending patents
+- 149 published papers, 12257 citations, 60 h-index, 55 granted patents, 23 pending patents
 - Executive Editor of Chemistry of Materials (Sep ’25-present) and Associate Editor (Jan ’18-Aug ‘25)
 - [Google Scholar](https://scholar.google.com/citations?user=OiDbRewAAAAJ&hl=ko) · [ORCID](https://orcid.org/0000-0002-0097-6738)
 
@@ -397,53 +397,55 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 4. Eun-Hyoung Cho, Sunghee Lee, Jung Yup Lee, Han-Bo-Ram Lee, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” KR 10-2960910, 4/29/2026 (with Samsung Electronics)
 5. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Tae Hwan Lim, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method and Method of Manufacturing Electronic Device Using the Same,” US 12,604,681, 4/14/2026
 6. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Tae Hwan Lim, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method and Method of Manufacturing Electronic Device Using the Same,” US 12,540,395, 2/3/2026
-7. Han-Bo-Ram Lee, Summal Zoha, “Selective Thin Film Deposition Method Using Area-Selective Atomic Layer Deposition Method, and Substrates Having Thin Films Selectively Formed Thereon,” JP 7793870, 12/22/2025
-8. Han-Bo-Ram Lee, Summal Zoha, “Selective Deposition Method of Thin Film Using Area-selective Atomic Layer Deposition and Substrate on Which a Thin Film is Selectively Formed,” KR 10-2892382, 11/25/2025
-9. Eun-Hyoung Cho, Sunghee Lee, Jung Yup Lee, Han-Bo-Ram Lee, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” US 12,416,079, 9/16/2025 (with Samsung Electronics)
-10. Eun-Hyoung Cho, Han-Bo-Ram Lee, Sunghee Lee, Jung Yup Lee, Chi Thang Nguyen, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” US 12,312,686, 5/27/2025 (with Samsung Electronics)
-11. Han-Bo-Ram Lee, Summal Zoha, “Area Selective Deposition of HfO<sub>2</sub> ALD on Metal, Oxide, and Nitride Using Inhibitor,” TW I882307, 4/30/2025
-12. Han-Bo-Ram Lee, Chan Hee Mun, “Methods for Implementation of Icephobic Surface with Polymer and Micro/Nano Powder,” 10-2489091, 1/11/2023
-13. Han-Bo-Ram Lee, Chi Thang Nguyen, “Method for Fabricating a Thin Film and a Thin Film Fabricated by the Same,” 10-2341035, 12/15/2021
-14. Han-Bo-Ram Lee, Woo-Hee Kim, “Method for Selectively Depositing Dichalcogenide Thin Film Using Atomic Layer Deposition,” KR 10-2299665, 9/2/2021
-15. Han-Bo-Ram Lee, Woo Hee Kim, “A Defect Healing Method by Selective Deposition for Memory Device,” 10-2225183, 3/3/2021
-16. Taekjib Choi, Ho-Jin Lee, Jun-Bong Lee, Han-Bo-Ram Lee, Hong-Woon Lee, Byung-Kook Ko, Jae-Kwang Lee, “Self-rectifying Ferroelectric Tunnel Junction Memory Device and Crosspoint Array Having the Same,” KR 10-2211410, 1/28/2021
-17. Han-Bo-Ram Lee, Hye Jin Lee, Byung-Kook Ko, “Method for Modifying Surfaces Using Rare Earth Metal Oxide Solution Mixed with Binder,” KR 10-2174483, 10/29/2020
-18. Han-Bo-Ram Lee, Hyun Gu Kim, Woo Hyeok Kwon, “A Color Electronic Textile and Preparation Method Thereof,” 10-2172190, 10/26/2020
-19. Taeyoon Lee, Jong Hyun Ahn, Juree Hong, Jae-Bok Lee, Han-Bo-Ram Lee, “Method for Healing Defect of Conductive Layer, Method for Forming Metal-Carbon Compound Layer, 2D Nano Materials, Transparent Electrode and Method for Manufacturing the Same,” US 10,811,162, 10/20/2020
-20. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Superhydrophobic Coating Material and Method for Manufacturing the Same,” US 10,392,701 B2, 08/27/2019
-21. Han-Bo-Ram Lee, Jae-Kwang Lee, Mohammed Rizwan Khan, “Method for Implementing Hydrophobic Surface using Spin Coating,” KR 10-1974955, 4/26/2019
-22. Han-Bo-Ram Lee, Jae-Kwang Lee, Mohammed Rizwan Khan, “Method for Implementing Hydrophobic Surface using Spray Coating,” 10-1974953, 4/26/2019
-23. Han-Bo-Ram Lee, Hyungjun Kim, Chang Mo Yoon, Il-Kwon Oh, “Method for Forming Thin Film,” KR 10-1942819, 1/22/2019
-24. Han-Bo-Ram Lee, “Fabrication Method of High Quality Materials for Quadruple Patterning using Heteroatom Alloying,” KR 10-1900181, 9/12/2018
-25. Han-Bo-Ram Lee, “Method for Forming Superhydrophobic Coating Layer using PDMS and Micropowders,” KR 10-1871073, 6/19/2018
-26. Han-Bo-Ram Lee, “Method for Modifying Hydrophobic Surfaces using Hydrophobic Ceramic Powders Having Core-shell Structure,” KR 10-1860206, 5/15/2018
-27. Han-Bo-Ram Lee, “Fabrication Method of Conductive Fibers,” KR 10-1846084, 3/30/2018
-28. Han-Bo-Ram Lee, Jaehong Yun, “Method for Forming Hydrophobic Coating Layer using Structuralizaion of PDMS Surface,” KR 10-1807407, 12/4/2017
-29. Han-Bo-Ram Lee, Hyun Gu Kim, “Self-healing Method of Self-healing Polymer using Defect-healed Reduced Graphene Oxide Heater,” KR 10-1807459, 12/4/2017
-30. Han-Bo-Ram Lee, Hyungjun Kim, Bo-Eun Park, Il-Kwon Oh, “Enhanced Electric Device for MOS Capacitor and the Manufacturing Method thereof,” KR 10-1752059, 6/22/2017
-31. Han-Bo-Ram Lee, Hyungjun Kim, Bo-Eun Park, Il-Kwon Oh, “Enhanced electrical characteristic Electric Device for MIM Capacitor and the Manufacturing Method thereof,” KR 10-1752060, 6/22/2017
-32. Han-Bo-Ram Lee, Hyungjun Kim, Jun Ho Choi, Il-Kwon Oh, “Method for Modifying Surface of Substrate Using Rare Earth Oxide Thin Film,” KR 10-1751619, 6/21/2017
-33. Taeyoon Lee, Jong Hyun Ahn, Juree Hong, Jae-Bok Lee, Han-Bo-Ram Lee, “Method for Healing Defect of Conductive Layer, Method for Forming Metal-carbon Compound Layer, 2D Nano Materials, Transparent Electrode and Method for Manufacturing the Same,” KR 10-1720168, 3/21/2017
-34. Han-Bo-Ram Lee, “3D Conductive Coating Method For Clear SEM Measurement,” KR 10-1686386, 12/7/2016
-35. Hyungjun Kim, Il-Kwon Oh, Chang-Mo Yun, Han-Bo-Ram Lee, “Filter For Removing Moisture And Method For Manufacturing The Same,” KR 10-1670337, 10/24/2016
-36. Han-Bo-Ram Lee, Hyun Gu Kim, “Manufacturing Method of Ultrathin Continuous Metal Film Using Surface Funtionalization,” KR 10-1672984, 10/31/2016
-37. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Apparatus for Plasma Enhanced Atomic Layer Deposition and Method for Forming Thin Film Oxides Using The Same,” KR 10-1662194, 9/27/2016
-38. Hyungjun Kim, Soo Hyun Kim, Jaehong Yun, Han-Bo-Ram Lee, “Semiconductor Device and Method For Manufacturing the Same,” US 9,396,994, 7/19/2016
-39. Hyungjun Kim, Soo Hyun Kim, Jaehong Yun, Han-Bo-Ram Lee, “Semiconductor Device and Method For Manufacturing the Same,” KR 10-1621852, 5/11/2016
-40. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Superhydrophobic Coating Material and Method for Manufacturing the Same,” KR 10-1617396, 4/26/2016
-41. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Method For Forming Coating Layer and Coating Material Having Waterproof Property,” KR 10-1615897, 4/21/2016
-42. Han-Bo-Ram Lee, “Manufacturing Method of Nanowire using Atomic Layer Deposition,” KR 10-1602628, 3/7/2016
-43. Gilsang Yoo, Il-Kwon Oh, Hyungjun Kim, Han-Bo-Ram Lee, “Apparatus Method for Performing Plasma Enhanced Atomic Layer Deposition Employing Very High Frequency,” KR 10-1596329, 2/16/2016
-44. Han-Bo-Ram Lee and Kwan Pyo Kim, “Healing Method of Defect using Atomic Layer Deposition,” KR 10-1568159, 11/5/2015
-45. Jaehong Yun, Soo Hyun Kim, Hyungjun Kim, Han-Bo-Ram Lee, “Copper Layer Capping Method and Method for Fabricating Copper Wire Employing the Same,” KR 10-1553357, 9/9/2015
-46. Han-Bo-Ram Lee, Jaemin Kim, Jeong Won Lee, Heung-Soon Lee, Hyungjun Kim, “Method for Fabrication of Metal Nanostructures by using Supercritical Fluid Deposition,” KR 10-1124351, 2/29/2012
-47. Han-Bo-Ram Lee, Gil Ho Gu, C.G. Park, Hyungjun Kim, “Manufacturing Method of Metal Nanostructures,” KR 10-1124352, 2/29/2012
-48. Han-Bo-Ram Lee, Woo-Hee Kim, Hyungjun Kim, “Method for Forming Contacts of Semiconductor Devices using The Selective Deposition,” KR 10-1078309, 10/25/2011
-49. Han-Bo-Ram Lee, Gil Ho Gu, C.G. Park, J.Y. Son, Hyungjun Kim, “Fabrication Method of Catalyst-less Metal Nanorods by Plasma-Enhanced Atomic Layer Deposition and A Semiconductor Element,” KR 10-0920456, 9/29/2009
-50. Han-Bo-Ram Lee, J.Y. Son, Hyungjun Kim, “Manufacturing Method of Metal Silicide Thin Layer by Plasma-Enhanced Atomic Layer Deposition without Annealing,” KR 10-0920455, 9/29/2009
-51. Han-Bo-Ram Lee, J.Y. Son, Hyungjun Kim, “Manufacturing Method of Metal Silicide by Plasma-Enhanced Atomic Layer Deposition for Contact Application in Semiconductor Devices,” KR 10-0872799, 12/2/2008
-52. Han-Bo-Ram Lee, Gil Ho Gu, C.G. Park, Hyungjun Kim, “Method for Forming Metal-Silicide Layer in Semiconductor Devices using Plasma Nitridation,” KR 10-0872801, 12/2/2008
-53. Hyungjun Kim, Y.H. Shin, Y.S. Woo, Han-Bo-Ram Lee, J.Y. Son, “Transistor and Nonvolatile Memory using Deformation Resistivity of Carbon Nanotube and Piezoelectric Effect,” KR 10-0848813, 7/28/2007
+7. Han-Bo-Ram Lee, Summal Zoha, “Area Selective Deposition of HfO<sub>2</sub> ALD on Metal, Oxide, and Nitride Using Inhibitor,” TW I911702, 1/11/2026
+8. Han-Bo-Ram Lee, Summal Zoha, “Selective Thin Film Deposition Method Using Area-Selective Atomic Layer Deposition Method, and Substrates Having Thin Films Selectively Formed Thereon,” JP 7793870, 12/22/2025
+9. Han-Bo-Ram Lee, Summal Zoha, “Selective Deposition Method of Thin Film Using Area-selective Atomic Layer Deposition and Substrate on Which a Thin Film is Selectively Formed,” KR 10-2892382, 11/25/2025
+10. Eun-Hyoung Cho, Sunghee Lee, Jung Yup Lee, Han-Bo-Ram Lee, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” US 12,416,079, 9/16/2025 (with Samsung Electronics)
+11. Eun-Hyoung Cho, Han-Bo-Ram Lee, Sunghee Lee, Jung Yup Lee, Chi Thang Nguyen, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” CN 113818009B, 8/19/2025 (with Samsung Electronics)
+12. Eun-Hyoung Cho, Han-Bo-Ram Lee, Sunghee Lee, Jung Yup Lee, Chi Thang Nguyen, “Method and Apparatus for Filling Gap Using Atomic Layer Deposition,” US 12,312,686, 5/27/2025 (with Samsung Electronics)
+13. Han-Bo-Ram Lee, Summal Zoha, “Area Selective Deposition of HfO<sub>2</sub> ALD on Metal, Oxide, and Nitride Using Inhibitor,” TW I882307, 5/1/2025
+14. Han-Bo-Ram Lee, Chan Hee Mun, “Methods for Implementation of Icephobic Surface with Polymer and Micro/Nano Powder,” 10-2489091, 1/11/2023
+15. Han-Bo-Ram Lee, Chi Thang Nguyen, “Method for Fabricating a Thin Film and a Thin Film Fabricated by the Same,” 10-2341035, 12/15/2021
+16. Han-Bo-Ram Lee, Woo-Hee Kim, “Method for Selectively Depositing Dichalcogenide Thin Film Using Atomic Layer Deposition,” KR 10-2299665, 9/2/2021
+17. Han-Bo-Ram Lee, Woo Hee Kim, “A Defect Healing Method by Selective Deposition for Memory Device,” 10-2225183, 3/3/2021
+18. Taekjib Choi, Ho-Jin Lee, Jun-Bong Lee, Han-Bo-Ram Lee, Hong-Woon Lee, Byung-Kook Ko, Jae-Kwang Lee, “Self-rectifying Ferroelectric Tunnel Junction Memory Device and Crosspoint Array Having the Same,” KR 10-2211410, 1/28/2021
+19. Han-Bo-Ram Lee, Hye Jin Lee, Byung-Kook Ko, “Method for Modifying Surfaces Using Rare Earth Metal Oxide Solution Mixed with Binder,” KR 10-2174483, 10/29/2020
+20. Han-Bo-Ram Lee, Hyun Gu Kim, Woo Hyeok Kwon, “A Color Electronic Textile and Preparation Method Thereof,” 10-2172190, 10/26/2020
+21. Taeyoon Lee, Jong Hyun Ahn, Juree Hong, Jae-Bok Lee, Han-Bo-Ram Lee, “Method for Healing Defect of Conductive Layer, Method for Forming Metal-Carbon Compound Layer, 2D Nano Materials, Transparent Electrode and Method for Manufacturing the Same,” US 10,811,162, 10/20/2020
+22. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Superhydrophobic Coating Material and Method for Manufacturing the Same,” US 10,392,701 B2, 08/27/2019
+23. Han-Bo-Ram Lee, Jae-Kwang Lee, Mohammed Rizwan Khan, “Method for Implementing Hydrophobic Surface using Spin Coating,” KR 10-1974955, 4/26/2019
+24. Han-Bo-Ram Lee, Jae-Kwang Lee, Mohammed Rizwan Khan, “Method for Implementing Hydrophobic Surface using Spray Coating,” 10-1974953, 4/26/2019
+25. Han-Bo-Ram Lee, Hyungjun Kim, Chang Mo Yoon, Il-Kwon Oh, “Method for Forming Thin Film,” KR 10-1942819, 1/22/2019
+26. Han-Bo-Ram Lee, “Fabrication Method of High Quality Materials for Quadruple Patterning using Heteroatom Alloying,” KR 10-1900181, 9/12/2018
+27. Han-Bo-Ram Lee, “Method for Forming Superhydrophobic Coating Layer using PDMS and Micropowders,” KR 10-1871073, 6/19/2018
+28. Han-Bo-Ram Lee, “Method for Modifying Hydrophobic Surfaces using Hydrophobic Ceramic Powders Having Core-shell Structure,” KR 10-1860206, 5/15/2018
+29. Han-Bo-Ram Lee, “Fabrication Method of Conductive Fibers,” KR 10-1846084, 3/30/2018
+30. Han-Bo-Ram Lee, Jaehong Yun, “Method for Forming Hydrophobic Coating Layer using Structuralizaion of PDMS Surface,” KR 10-1807407, 12/4/2017
+31. Han-Bo-Ram Lee, Hyun Gu Kim, “Self-healing Method of Self-healing Polymer using Defect-healed Reduced Graphene Oxide Heater,” KR 10-1807459, 12/4/2017
+32. Han-Bo-Ram Lee, Hyungjun Kim, Bo-Eun Park, Il-Kwon Oh, “Enhanced Electric Device for MOS Capacitor and the Manufacturing Method thereof,” KR 10-1752059, 6/22/2017
+33. Han-Bo-Ram Lee, Hyungjun Kim, Bo-Eun Park, Il-Kwon Oh, “Enhanced electrical characteristic Electric Device for MIM Capacitor and the Manufacturing Method thereof,” KR 10-1752060, 6/22/2017
+34. Han-Bo-Ram Lee, Hyungjun Kim, Jun Ho Choi, Il-Kwon Oh, “Method for Modifying Surface of Substrate Using Rare Earth Oxide Thin Film,” KR 10-1751619, 6/21/2017
+35. Taeyoon Lee, Jong Hyun Ahn, Juree Hong, Jae-Bok Lee, Han-Bo-Ram Lee, “Method for Healing Defect of Conductive Layer, Method for Forming Metal-carbon Compound Layer, 2D Nano Materials, Transparent Electrode and Method for Manufacturing the Same,” KR 10-1720168, 3/21/2017
+36. Han-Bo-Ram Lee, “3D Conductive Coating Method For Clear SEM Measurement,” KR 10-1686386, 12/7/2016
+37. Hyungjun Kim, Il-Kwon Oh, Chang-Mo Yun, Han-Bo-Ram Lee, “Filter For Removing Moisture And Method For Manufacturing The Same,” KR 10-1670337, 10/24/2016
+38. Han-Bo-Ram Lee, Hyun Gu Kim, “Manufacturing Method of Ultrathin Continuous Metal Film Using Surface Funtionalization,” KR 10-1672984, 10/31/2016
+39. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Apparatus for Plasma Enhanced Atomic Layer Deposition and Method for Forming Thin Film Oxides Using The Same,” KR 10-1662194, 9/27/2016
+40. Hyungjun Kim, Soo Hyun Kim, Jaehong Yun, Han-Bo-Ram Lee, “Semiconductor Device and Method For Manufacturing the Same,” US 9,396,994, 7/19/2016
+41. Hyungjun Kim, Soo Hyun Kim, Jaehong Yun, Han-Bo-Ram Lee, “Semiconductor Device and Method For Manufacturing the Same,” KR 10-1621852, 5/11/2016
+42. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Superhydrophobic Coating Material and Method for Manufacturing the Same,” KR 10-1617396, 4/26/2016
+43. Hyungjun Kim, Il-Kwon Oh, Han-Bo-Ram Lee, “Method For Forming Coating Layer and Coating Material Having Waterproof Property,” KR 10-1615897, 4/21/2016
+44. Han-Bo-Ram Lee, “Manufacturing Method of Nanowire using Atomic Layer Deposition,” KR 10-1602628, 3/7/2016
+45. Gilsang Yoo, Il-Kwon Oh, Hyungjun Kim, Han-Bo-Ram Lee, “Apparatus Method for Performing Plasma Enhanced Atomic Layer Deposition Employing Very High Frequency,” KR 10-1596329, 2/16/2016
+46. Han-Bo-Ram Lee and Kwan Pyo Kim, “Healing Method of Defect using Atomic Layer Deposition,” KR 10-1568159, 11/5/2015
+47. Jaehong Yun, Soo Hyun Kim, Hyungjun Kim, Han-Bo-Ram Lee, “Copper Layer Capping Method and Method for Fabricating Copper Wire Employing the Same,” KR 10-1553357, 9/9/2015
+48. Han-Bo-Ram Lee, Jaemin Kim, Jeong Won Lee, Heung-Soon Lee, Hyungjun Kim, “Method for Fabrication of Metal Nanostructures by using Supercritical Fluid Deposition,” KR 10-1124351, 2/29/2012
+49. Han-Bo-Ram Lee, Gil Ho Gu, C.G. Park, Hyungjun Kim, “Manufacturing Method of Metal Nanostructures,” KR 10-1124352, 2/29/2012
+50. Han-Bo-Ram Lee, Woo-Hee Kim, Hyungjun Kim, “Method for Forming Contacts of Semiconductor Devices using The Selective Deposition,” KR 10-1078309, 10/25/2011
+51. Han-Bo-Ram Lee, Gil Ho Gu, C.G. Park, J.Y. Son, Hyungjun Kim, “Fabrication Method of Catalyst-less Metal Nanorods by Plasma-Enhanced Atomic Layer Deposition and A Semiconductor Element,” KR 10-0920456, 9/29/2009
+52. Han-Bo-Ram Lee, J.Y. Son, Hyungjun Kim, “Manufacturing Method of Metal Silicide Thin Layer by Plasma-Enhanced Atomic Layer Deposition without Annealing,” KR 10-0920455, 9/29/2009
+53. Han-Bo-Ram Lee, J.Y. Son, Hyungjun Kim, “Manufacturing Method of Metal Silicide by Plasma-Enhanced Atomic Layer Deposition for Contact Application in Semiconductor Devices,” KR 10-0872799, 12/2/2008
+54. Han-Bo-Ram Lee, Gil Ho Gu, C.G. Park, Hyungjun Kim, “Method for Forming Metal-Silicide Layer in Semiconductor Devices using Plasma Nitridation,” KR 10-0872801, 12/2/2008
+55. Hyungjun Kim, Y.H. Shin, Y.S. Woo, Han-Bo-Ram Lee, J.Y. Son, “Transistor and Nonvolatile Memory using Deformation Resistivity of Carbon Nanotube and Piezoelectric Effect,” KR 10-0848813, 7/28/2007
 
 ### Pending
 
