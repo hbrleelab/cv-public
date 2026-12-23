@@ -441,7 +441,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 2. Han-Bo-Ram Lee, Summal Zoha, Yongjin Kim, Sanghoon Ahn, Minkyung Lee, Woojin Lee, Hangyeol Choi, “Semiconductor Devices,” 10-2024-0087160, 7/2/2024
 3. Han-Bo-Ram Lee, Il-Kwon Oh, “Dysprosium as a Crystalline Aligner in HfO<sub>2</sub> Thin Films by Atomic Layer Deposition,” 10-2022-0164227, 11/30/2022
 4. Han-Bo-Ram Lee, Summal Zoha, “Area Selective Deposition of HfO<sub>2</sub> ALD on Metal, Oxide, and Nitride Using Organothiol Inhibitor,” 10-2022-0047877, 4/19/2022
-5. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Sung Hwan Jo, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method And Manufacturing Method Of Electronic Device Applying The Same,” 10-2022-0021554, 2/18/2022
+5. Han-Bo-Ram Lee, Do Han Lee, Eun Soo Kim, Seung Wook Ryu, Sung Hwan Jo, Abu Saad Aqueel Ahmad Ansari, Ngoc Le Trinh, “Thin Film Deposition Method And Manufacturing Method Of Electronic Device Applying The Same,” 10-2022-0021554, 2/18/2022 (allowed, December 22, 2026)
 6. Taekjib Choi, Ho-Jin Lee, Jun-Bong Lee, Han-Bo-Ram Lee, Hong-Woon Lee, Byung-Kook Ko, Jae Kwang Lee, “Self-rectifying Ferroelectric Tunnel Junction Memory Device and Crosspoint Array Having the Same,” 10-2018-0037603, 3/30/2018
 7. Han-Bo-Ram Lee, “Fabrication Method of High Quality Materials for Quadruple Patterning using Heteroatom Alloying,” PCT/KR2017/013109, 11/17/2017
 8. Hyungjun Kim, Il-Kwon Oh, Chang-Mo Yun, Han-Bo-Ram Lee, “Method for Forming Thin Film,” PCT/ KR2016/014333, 12/7/2016
