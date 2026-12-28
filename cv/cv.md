@@ -91,37 +91,66 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Technical Skills
 
-- Thin film deposition equipment
-    - Extensive experience with the design, construction, and film growth in atomic layer deposition
-    - Nanoscale film depositions by sputtering and evaporation
-    - Surface treatment and modification by using plasma or coating monolayer
-    - Handling of toxic gases and safety system (design and construction of scrubber and gas lines)
+### Experimental
+
+- Thin film deposition
+    - Atomic layer deposition (ALD): reactor design and construction, process development, and film growth
+    - Area-selective deposition (ASD) using small-molecule and precursor inhibitors
+    - Atomic layer modulation (ALM) for composition control of multicomponent films
+    - Hot-wire generation of atomic hydrogen for low-temperature metal ALD
+    - Sputtering and evaporation of nanoscale films
+    - Surface treatment and modification using plasma or monolayer coatings
+    - Toxic gas handling and safety systems, including design and construction of scrubbers and gas lines
 - Thin film analysis
-    - TEM sample preparation and imaging technique with energy dispersive spectroscopy and electron energy loss spectroscopy analyses
-    - X-ray diffraction, synchrotron radiation XRD and XRR with simulation
-    - Scanning electron microscopy with energy dispersive spectroscopy
-    - Design and construction of in situ surface analysis equipments using quadrupole mass spectroscopy and synchrotron radiation X-ray reflectivity
-    - Atomic force microscopy and roughness analyses
-    - Secondary ion mass spectroscopy for depth profile analysis
-    - Rutherford backscattering and simulation for depth profile analysis
-    - X-ray photoelectron spectroscopy for chemical qualification and quantification analyses
-    - Auger electron spectroscopy for depth profile and area mapping analyses
-    - Glow discharge optical emission spectroscopy for depth profile analysis
-    - Surface contact angle measurement for hydrophobicity analysis
-    - Inductively-coupled plasma mass spectroscopy for metal quantification
+    - Transmission electron microscopy (TEM): sample preparation, imaging, energy-dispersive X-ray spectroscopy (EDS), and electron energy loss spectroscopy (EELS)
+    - Scanning electron microscopy (SEM) with EDS
+    - X-ray diffraction (XRD) and X-ray reflectivity (XRR), including synchrotron measurements and simulation
+    - In situ surface analysis: design and construction of systems using quadrupole mass spectrometry (QMS) and synchrotron XRR
+    - X-ray photoelectron spectroscopy (XPS) for qualitative and quantitative chemical analysis
+    - Auger electron spectroscopy (AES) for depth profiling and area mapping
+    - Depth profiling by secondary ion mass spectrometry (SIMS), Rutherford backscattering spectrometry (RBS) with simulation, and glow discharge optical emission spectroscopy (GD-OES)
+    - Inductively coupled plasma mass spectrometry (ICP-MS) for metal quantification
+    - Atomic force microscopy (AFM) for surface roughness analysis
+    - Spectroscopic ellipsometry for film thickness measurement
+    - Contact angle measurement for surface hydrophobicity
 - Device fabrication
-    - Rapid thermal annealing (forming gas annealing, oxidation, reduction process)
     - Photolithography
-    - Wet chemical etching and reactive ion etching
-- Electrical property measurement:
-    - Capacitance-voltage (CV) and current-voltage (IV) measurements for metal-oxide-semiconductor characterizations
-    - 4-point probe measurement for thin film resistivity
-- Software tools:
-    - Mathematica for calculation and fitting data
-    - Nanoparticle analysis using computational method (ImageJ, Gatan Microscope)
-    - LabVIEW for control of equipment and data acquisition (Certificates of “LabVIEW Basics II Course” and “Signal Conditioning Course” from National Instrument)
-    - SPEC and C-PLOT for control of X-ray goniometer and data acquisition of X-ray diffraction
-    - Parratt32 for X-ray reflectivity simulation, RUMP for Rutherford backscattering simulation
+    - Wet chemical etching and reactive ion etching (RIE)
+    - Rapid thermal annealing (RTA) for forming gas annealing, oxidation, and reduction
+- Electrical measurement
+    - Capacitance–voltage (C–V) and current–voltage (I–V) characterization of metal-oxide-semiconductor (MOS) structures
+    - Four-point probe measurement of thin film resistivity
+- Instrument control & data analysis
+    - LabVIEW for equipment control and data acquisition (National Instruments certificates: LabVIEW Basics II Course and Signal Conditioning Course)
+    - SPEC and C-PLOT for X-ray goniometer control and XRD data acquisition
+    - Parratt32 for XRR simulation and RUMP for RBS simulation
+    - ImageJ and Gatan microscopy software for nanoparticle analysis
+
+### Computational
+
+- Large language models & AI agents
+    - Multi-agent workflows for research and laboratory management
+    - Prompt and context design, and AI-assisted literature search with source citation
+    - Extraction of process data from the literature, with comparison across models (Claude, GPT, Gemini)
+- Machine learning & deep learning
+    - Experimentally grounded machine learning for precursor–surface–reactant chemistry in ALD
+    - Generative diffusion models for inverse design of oxide thin films (MatterGen)
+    - Graph neural networks for predicting band gap and dielectric constant (ALIGNN)
+- Machine-learning interatomic potentials
+    - Structure relaxation and stability screening of oxides (CHGNet, SevenNet)
+    - Precursor adsorption and surface reactions (PFP in Matlantis)
+- First-principles calculations
+    - Density functional theory (DFT) for adsorption of precursors and inhibitors on surfaces (VASP)
+    - Reaction pathways and energy barriers by the nudged elastic band method
+- Molecular dynamics & Monte Carlo
+    - Monte Carlo simulation of precursor adsorption and steric hindrance (in-house R code)
+    - Ab initio molecular dynamics of amorphous oxides (VASP)
+    - Special quasirandom structures for doped oxides (ATAT)
+- Programming & data
+    - Python for structure handling and data analysis (pymatgen, ASE)
+    - Database and website development (ALDB, aldb.science)
+    - Local model inference on GPUs and Apple silicon
+    - Mathematica for calculation and data fitting
 
 ## Research Group
 
