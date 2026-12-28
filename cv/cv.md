@@ -128,7 +128,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ### Computational
 
-<small>Methods used in research directed as principal investigator, with hands-on work in AI agents, literature data extraction, and database development.</small>
+<small>Methods used in research directed as principal investigator, with hands-on use of AI agents for literature data extraction and database development.</small>
 
 - Large language models & AI agents
     - Multi-agent workflows for research and laboratory management
