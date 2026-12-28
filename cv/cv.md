@@ -95,7 +95,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 - Thin film deposition
     - Atomic layer deposition (ALD): reactor design and construction, process development, and film growth
-    - Area-selective deposition (ASD) using small-molecule and precursor inhibitors
+    - Area-selective deposition (ASD) using self-assembled monolayers and small-molecule or precursor inhibitors
     - Atomic layer modulation (ALM) for composition control of multicomponent films
     - Hot-wire generation of atomic hydrogen for low-temperature metal ALD
     - Sputtering and evaporation of nanoscale films
@@ -151,7 +151,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 - Programming & data
     - Python for structure handling and data analysis (pymatgen, ASE)
     - Database and website development (ALDB, aldb.science)
-    - Local model inference on GPUs and Apple silicon
+    - Nucleation modeling for ALD film and nanoparticle growth
     - Mathematica for calculation and data fitting
 
 ## Research Group
