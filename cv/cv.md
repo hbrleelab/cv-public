@@ -95,11 +95,16 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 - Thin film deposition
     - Atomic layer deposition (ALD): reactor design and construction, process development, and film growth
+    - Thermal, plasma-enhanced, and very-high-frequency (VHF) plasma ALD of metals, oxides, and nitrides
+    - ALD on textiles, fibers, and 2D materials, including defect healing of graphene
     - Area-selective deposition (ASD) using self-assembled monolayers and small-molecule or precursor inhibitors
+    - Integrated area-selective deposition and etching, and seamless gap-filling of 3D nanostructures
+    - Area-selective chemical vapor deposition (CVD) and supercritical fluid deposition
     - Atomic layer modulation (ALM) for composition control of multicomponent films
     - Hot-wire generation of atomic hydrogen for low-temperature metal ALD
     - Sputtering and evaporation of nanoscale films
     - Surface treatment and modification using plasma or monolayer coatings
+    - Superhydrophobic and icephobic coatings using rare-earth oxides and polymer–particle composites
     - Toxic gas handling and safety systems, including design and construction of scrubbers and gas lines
 - Thin film analysis
     - Transmission electron microscopy (TEM): sample preparation, imaging, energy-dispersive X-ray spectroscopy (EDS), and electron energy loss spectroscopy (EELS)
@@ -113,13 +118,20 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
     - Atomic force microscopy (AFM) for surface roughness analysis
     - Spectroscopic ellipsometry for film thickness measurement
     - Contact angle measurement for surface hydrophobicity
+    - Fourier transform infrared spectroscopy (FT-IR) for inhibitor adsorption and Raman spectroscopy for graphene defects
+    - Grazing-incidence wide-angle X-ray scattering (GIWAXS) for thin film microstructure
+    - Optical transmittance measurement and color design of multilayer films (Essential Macleod)
+    - Water vapor transmission rate by calcium test, and ice adhesion strength
 - Device fabrication
     - Photolithography
     - Wet chemical etching and reactive ion etching (RIE)
     - Rapid thermal annealing (RTA) for forming gas annealing, oxidation, and reduction
+    - Metal silicide contacts, metal-oxide-semiconductor (MOS) capacitors, photodiodes, and memory devices
+    - Double patterning using block copolymer templates and ALD
 - Electrical measurement
     - Capacitance–voltage (C–V) and current–voltage (I–V) characterization of metal-oxide-semiconductor (MOS) structures
     - Four-point probe measurement of thin film resistivity
+    - Polarization–electric field (P–E) hysteresis of ferroelectric films, and dielectric constant of high-k films
 - Instrument control & data analysis
     - LabVIEW for equipment control and data acquisition (National Instruments certificates: LabVIEW Basics II Course and Signal Conditioning Course)
     - SPEC and C-PLOT for X-ray goniometer control and XRD data acquisition
@@ -156,7 +168,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 - First-principles calculations
     - Density functional theory (DFT) for adsorption of precursors and inhibitors on surfaces (VASP)
     - Reaction pathways and energy barriers by the nudged elastic band method
-    - Molecular quantum chemistry calculations of precursors (Gaussian)
+    - Molecular quantum chemistry calculations of precursors and surface reactions (Gaussian, ORCA)
 - Molecular dynamics & Monte Carlo
     - Monte Carlo simulation of precursor adsorption and steric hindrance (in-house R code)
     - Ab initio molecular dynamics of amorphous oxides (VASP)
@@ -166,7 +178,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 - Programming & data
     - Python for structure handling and data analysis (pymatgen, ASE)
     - Database and website development (ALDB, aldb.science)
-    - Nucleation modeling for ALD film and nanoparticle growth
+    - Nucleation modeling for ALD film and nanoparticle growth, including the Johnson–Mehl–Avrami–Kolmogorov (JMAK) model
     - Local model inference on GPUs and Apple silicon
     - Mathematica for calculation and data fitting
 
