@@ -128,12 +128,22 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ### Computational
 
-<small>Methods used in research directed as principal investigator, with hands-on use of AI agents for literature data extraction and database development.</small>
+<small>Methods used in research directed as principal investigator, with hands-on design and use of AI agent systems, including literature data extraction and database development.</small>
 
-- Large language models & AI agents
-    - Multi-agent workflows for research and laboratory management
-    - Prompt and context design, and AI-assisted literature search with source citation
+- AI transformation (AX) & knowledge systems
+    - Advising industrial process R&D teams on AI adoption, from personal AI agents to team-level use
+    - LLM Wiki: linked knowledge bases built and updated by AI agents from papers, notes, and meeting records (Obsidian)
+    - Retrieval-augmented generation (RAG) with hybrid keyword and semantic search and source-grounded answers
+    - Second-brain design for individuals, and its extension to shared team knowledge
+- AI agent systems (Team HBRL)
+    - Multi-agent orchestration: a chief agent that assigns work to about 20 specialized agents in parallel and reviews the results
+    - Context engineering: standing rules, long-term memory, reusable skills, and a casebook of past decisions
+    - Reliability: human approval before external actions, source verification, cross-model review, and error logs turned into rules
+    - Automation: scheduled and overnight jobs, follow-up tracking, and tool integration through the Model Context Protocol (MCP) and APIs
+    - Web interface for directing agents by text and voice from any device
+- LLMs for research
     - Extraction of process data from the literature, with comparison across models (Claude, GPT, Gemini)
+    - AI-assisted literature search with source citation
 - Machine learning & deep learning
     - Experimentally grounded machine learning for precursor–surface–reactant chemistry in ALD
     - Generative diffusion models for inverse design of oxide thin films (MatterGen)
