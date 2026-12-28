@@ -128,12 +128,12 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ### Computational
 
-<small>Methods used in research directed as principal investigator, with hands-on design and use of AI agent systems, including literature data extraction and database development.</small>
+<small>Methods used, developed, or directed in research and advisory work.</small>
 
 - AI transformation (AX) & knowledge systems
     - Advising industrial process R&D teams on AI adoption, from personal AI agents to team-level use
     - LLM Wiki: linked knowledge bases built and updated by AI agents from papers, notes, and meeting records (Obsidian)
-    - Retrieval-augmented generation (RAG) with hybrid keyword and semantic search and source-grounded answers
+    - Retrieval-augmented generation (RAG) and GraphRAG, with hybrid keyword and semantic search and source-grounded answers
     - Second-brain design for individuals, and its extension to shared team knowledge
 - AI agent systems (Team HBRL)
     - Multi-agent orchestration: a chief agent that assigns work to about 20 specialized agents in parallel and reviews the results
@@ -148,20 +148,26 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
     - Experimentally grounded machine learning for precursor–surface–reactant chemistry in ALD
     - Generative diffusion models for inverse design of oxide thin films (MatterGen)
     - Graph neural networks for predicting band gap and dielectric constant (ALIGNN)
+    - Descriptor-based property prediction with random forest, XGBoost, and neural networks (RDKit, scikit-learn)
+    - AI-driven digital twins of ALD processes
 - Machine-learning interatomic potentials
-    - Structure relaxation and stability screening of oxides (CHGNet, SevenNet)
+    - Structure relaxation and stability screening (CHGNet, SevenNet, MatterSim, MACE)
     - Precursor adsorption and surface reactions (PFP in Matlantis)
 - First-principles calculations
     - Density functional theory (DFT) for adsorption of precursors and inhibitors on surfaces (VASP)
     - Reaction pathways and energy barriers by the nudged elastic band method
+    - Molecular quantum chemistry calculations of precursors (Gaussian)
 - Molecular dynamics & Monte Carlo
     - Monte Carlo simulation of precursor adsorption and steric hindrance (in-house R code)
     - Ab initio molecular dynamics of amorphous oxides (VASP)
     - Special quasirandom structures for doped oxides (ATAT)
+    - Reactive molecular dynamics of hydrogen–surface reactions (LAMMPS, OVITO)
+    - Kinetic Monte Carlo simulation of film growth
 - Programming & data
     - Python for structure handling and data analysis (pymatgen, ASE)
     - Database and website development (ALDB, aldb.science)
     - Nucleation modeling for ALD film and nanoparticle growth
+    - Local model inference on GPUs and Apple silicon
     - Mathematica for calculation and data fitting
 
 ## Research Group
