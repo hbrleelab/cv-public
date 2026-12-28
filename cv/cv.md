@@ -554,7 +554,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ### Book Chapters
 
-1. Summal Zoha, Byungchan Lee, and Han-Bo-Ram Lee*, “Defect Chemistry and Associated Organic Functionalization Strategies in Area-Selective Deposition,” in the section of "Organic Functionalization of Inorganic Surafces,” submitted to the Encyclopedia of Interfacial Chemistry, 2nd Edition, Elsevier. [Corresponding author]
+1. Summal Zoha, Byungchan Lee, and Han-Bo-Ram Lee*, “Defect Chemistry and Associated Organic Functionalization Strategies in Area-Selective Deposition,” in the section of "Organic Functionalization of Inorganic Surfaces,” submitted to the Encyclopedia of Interfacial Chemistry, 2nd Edition, Elsevier. [Corresponding author]
 2. Hyungjun Kim, Soo Hyun Kim, and Han-Bo-Ram Lee, “Back End of the Line,” in Atomic Layer Deposition for Semiconductors, Ed. Cheol Seong Hwang, Springer, ISBN: 978-1-4614-8054-9, 10/19/2013, http://dx.doi.org/10.1007/978-1-4614-8054-9_8, [Co-author]
 3. Han-Bo-Ram Lee and Stacey F. Bent, “Chapter 9. Nanopatterning by Area-Selective Atomic Layer Deposition,” in Atomic Layer Deposition of Nanostructured Materials, Ed. Nicola Pinna and Mato Knez, Wiley-VCH (2011), ISBN: 978-3-527-32797-3, 1/2/2012, http://dx.doi.org/10.1002/9783527639915.ch9, [First author]
 
@@ -850,9 +850,9 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
     - For sophomore, spring
 - Modern Physics
     - For sophomore, fall
-- Semiconductori Device Nanofabrications 1
+- Semiconductor Device Nanofabrications 1
     - For junior, spring
-- Semiconductori Device Nanofabrications 2
+- Semiconductor Device Nanofabrications 2
     - For junior, fall
 - Materials Analysis
     - For graduate student
