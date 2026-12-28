@@ -445,7 +445,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ### Korean (NRF)
 
 1. “Growth of Atomic Layer Deposition Platinum on TiO<sub>2</sub>,” Hyun Gu Kim and Han-Bo-Ram Lee*, 48 (2), 38-42, **Journal of the Korean Institute of Surface Engineering**, http://dx.doi.org/10.5695/JKISE.2015.48.2.38, [Corresponding author]
-2. “원자층증착기술에서 표면특성에 따른 나노재료의 차원변환기술,” Han-Bo-Ram Lee, **Journal of Informative Display**, 14(5), 23-32 (2013), 10/31/2013, http://www.k-ids.or.kr/search/paper_list.asp, [First author]
+2. “원자층증착기술에서 표면특성에 따른 나노재료의 차원변환기술,” Han-Bo-Ram Lee, **Journal of Informative Display**, 14(5), 23-32 (2013), 10/31/2013, https://k-ids.or.kr/search/shome.asp, [First author]
 
 ## Patents
 
