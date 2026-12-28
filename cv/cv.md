@@ -477,13 +477,18 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Technology Transfer
 
-1. "Fabrication Method of Conductive Fibers," KR 10-1846084, transferred to Hanil Corporation, 5/30/2025
-2. "Method for Forming Superhydrophobic Coating Layer using PDMS and Micropowders," KR 10-1871073, transferred to Pyocell Co., Ltd., 9/23/2024
-3. "Method for Forming Hydrophobic Coating Layer using Structuralization of PDMS Surface," KR 10-1807407, transferred to H-Steel Co., Ltd., 8/9/2024
-4. "Manufacturing Method of Ultrathin Continuous Metal Film Using Surface Functionalization," KR 10-1672984, transferred to Moon-Ju Park, 1/4/2024
-5. "Healing Method of Defect using Atomic Layer Deposition," KR 10-1568159, transferred to ADWIN Co., Ltd., 11/15/2023
-6. "Manufacturing Method of Nanowire using Atomic Layer Deposition," KR 10-1602628, transferred to Daon F&E Co., Ltd., 4/7/2023
-7. "3D Conductive Coating Method For Clear SEM Measurement," KR 10-1686386, transferred to Moman Co., Ltd., 8/30/2018
+1. "Method for Modifying Hydrophobic Surfaces using Hydrophobic Ceramic Powders Having Core-shell Structure," KR 10-1860206, transferred to Traction, 11/9/2026
+2. "Method for Modifying Surfaces Using Rare Earth Metal Oxide Solution Mixed with Binder," KR 10-2174483, transferred to Ecoreon Co., Ltd., 10/22/2026
+3. "Method for Modifying Surface of Substrate Using Rare Earth Oxide Thin Film," KR 10-1751619, transferred to Ecoreon Co., Ltd., 10/22/2026
+4. "Module for Generating Radical, Apparatus for Atomic Layer Deposition Using the Same, and Method for Atomic Layer Deposition," KR 10-3025138, and "Low Temperature Atomic Layer Deposition Method for Forming Ruthenium Thin Film and Semiconductor Device Using the Same," KR 10-2024-0056089 (application), transferred to CN1 Co., Ltd., 7/31/2025
+5. "Fabrication Method of Conductive Fibers," KR 10-1846084, transferred to Hanil Corporation, 5/28/2025
+6. "Method for Forming Superhydrophobic Coating Layer using PDMS and Micropowders," KR 10-1871073, transferred to Pyocell Co., Ltd., 9/13/2024
+7. "Method for Forming Hydrophobic Coating Layer using Structuralization of PDMS Surface," KR 10-1807407, transferred to H-Steel Co., Ltd., 7/25/2024
+8. "Manufacturing Method of Ultrathin Continuous Metal Film Using Surface Functionalization," KR 10-1672984, transferred to Moon-Ju Park, 11/27/2023
+9. "Dysprosium as a Crystalline Aligner in HfO<sub>2</sub> Thin Films by Atomic Layer Deposition," KR 10-2022-0164227 (application), with know-how on conductive coating equipment and process technology for SEM and TEM, transferred to CN1 Co., Ltd., 10/18/2023
+10. "Healing Method of Defect using Atomic Layer Deposition," KR 10-1568159, transferred to ADWIN Co., Ltd., 9/11/2023
+11. "Manufacturing Method of Nanowire using Atomic Layer Deposition," KR 10-1602628, transferred to Daon F&E Co., Ltd., 3/29/2023
+12. "3D Conductive Coating Method For Clear SEM Measurement," KR 10-1686386, transferred to ITechU Co., Ltd., 6/12/2018
 
 ## Book Chapters & Proceedings
 
