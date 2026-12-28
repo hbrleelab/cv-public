@@ -816,7 +816,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 - Industry–University Cooperation Meritorious Award (Encouragement Prize), Incheon National University 2025
     - Date: 2/20/2025
 - Excellent Lecture Award (Fall 2023), Incheon National University
-    - Courses: Modern Physics; Nanofabrication (taught in English)
+    - Courses: Modern Physics; Nanoprocessing (taught in English)
     - Date: 2024
 - Contribution Award, The Korean Institute of Electrical and Electronic Material Engineers (KIEEME) 2023
     - Date: 11/2/2023
