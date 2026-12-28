@@ -846,6 +846,15 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Teaching Activities
 
+### Current Courses (UNIST)
+
+- Kinetics for Materials Science and Semiconductor Process (SE68401)
+    - For graduate student, fall 2026
+- Atomic Layer Process for Semiconductor Device Fabrication (MSE472)
+    - For undergraduate student, spring 2027
+
+### Previous Courses (Incheon National University)
+
 - MSE Laboratory 1
     - For sophomore, spring
 - Modern Physics
