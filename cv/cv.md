@@ -804,8 +804,17 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Fellowship and Honor
 
+- Excellent Lecture Award (Graduate School), Incheon National University 2025
+    - Course: Reaction Kinetics (Spring 2025, taught in English)
+    - Date: 8/2025
 - Active Award, The Korean Institute of Electrical and Electronic Material Engineers (KIEEME) 2025
-    - Date: 6/2025
+    - Date: 6/18/2025
+- Industry–University Cooperation Meritorious Award (Encouragement Prize), Incheon National University 2025
+    - Date: 2/20/2025
+- Contribution Award, The Korean Institute of Electrical and Electronic Material Engineers (KIEEME) 2023
+    - Date: 11/2/2023
+- Industry–University Cooperation Award, College of Engineering, Incheon National University 2019
+    - Date: 8/20/2019
 - Research and Science Award of Incheon Metropolitan City 2017
     - Date: 4/9/2018
 - Young Scientist Award, The Korean Institute of Metals and Materials 2015
