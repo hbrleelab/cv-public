@@ -128,6 +128,8 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ### Computational
 
+<small>Methods used in research directed as principal investigator, with hands-on work in AI agents, literature data extraction, and database development.</small>
+
 - Large language models & AI agents
     - Multi-agent workflows for research and laboratory management
     - Prompt and context design, and AI-assisted literature search with source citation
@@ -774,7 +776,9 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Fellowship and Honor
 
-- Reseach and Science Award of Incheon Metropolitan City 2017
+- Active Award, The Korean Institute of Electrical and Electronic Material Engineers (KIEEME) 2025
+    - Date: 6/2025
+- Research and Science Award of Incheon Metropolitan City 2017
     - Date: 4/9/2018
 - Young Scientist Award, The Korean Institute of Metals and Materials 2015
     - Date: 4/23/2015
@@ -792,7 +796,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
     - Date: 12/15/2007
 - Best Poster Award, Material Research Society 2007 Fall Meeting
     - Title: Analytical study on initial growth stage of metal atomic layer deposition by synchrotron radiation X-ray reflectivity analysis
-    - Data: 11/28/2007
+    - Date: 11/28/2007
 - University fellowship, Sungkyunkwan University
     - Period: 2002 - 2004
 
