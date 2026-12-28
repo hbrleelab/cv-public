@@ -17,6 +17,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 - Ph.D at POSTECH, Republic of Korea (’09), Postdoc at Stanford, USA (’10-’13), Assistant Prof. (’13-’17) & Associate Professor (’17-’22) & Professor (’22-’26.8) at Incheon National University, Republic of Korea, and Professor at UNIST, Republic of Korea (Sep ’26-present)
 - 149 published papers, 12257 citations, 60 h-index, 55 granted patents, 23 pending patents
 - Executive Editor of Chemistry of Materials (Sep ’25-present) and Associate Editor (Jan ’18-Aug ‘25)
+- Founder of ALDB (Atomic Layer Database, [aldb.science](https://aldb.science)), an open database for atomic layer processing
 - [Google Scholar](https://scholar.google.com/citations?user=OiDbRewAAAAJ&hl=ko) · [ORCID](https://orcid.org/0000-0002-0097-6738)
 
 ## Education
@@ -710,6 +711,7 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 ### Current Appointments
 
 - Executive Editor of Chemistry of Materials, ACS Publications, 2025 - present
+- Founder, ALDB (Atomic Layer Database), https://aldb.science, 2026 - present
 - Visiting Consulting Professor, SK hynix, 2026 - present
 - Program Committee, ALD/ALE, 2018 - present
 - Steering Committee, ALD, 2026 - present
