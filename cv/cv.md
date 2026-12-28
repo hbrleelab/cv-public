@@ -477,18 +477,18 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Technology Transfer
 
-1. "Method for Modifying Hydrophobic Surfaces using Hydrophobic Ceramic Powders Having Core-shell Structure," KR 10-1860206, transferred to Traction, 11/9/2026
-2. "Method for Modifying Surfaces Using Rare Earth Metal Oxide Solution Mixed with Binder," KR 10-2174483, transferred to Ecoreon Co., Ltd., 10/22/2026
-3. "Method for Modifying Surface of Substrate Using Rare Earth Oxide Thin Film," KR 10-1751619, transferred to Ecoreon Co., Ltd., 10/22/2026
-4. "Module for Generating Radical, Apparatus for Atomic Layer Deposition Using the Same, and Method for Atomic Layer Deposition," KR 10-3025138, and "Low Temperature Atomic Layer Deposition Method for Forming Ruthenium Thin Film and Semiconductor Device Using the Same," KR 10-2024-0056089 (application), transferred to CN1 Co., Ltd., 7/31/2025
-5. "Fabrication Method of Conductive Fibers," KR 10-1846084, transferred to Hanil Corporation, 5/28/2025
-6. "Method for Forming Superhydrophobic Coating Layer using PDMS and Micropowders," KR 10-1871073, transferred to Pyocell Co., Ltd., 9/13/2024
-7. "Method for Forming Hydrophobic Coating Layer using Structuralization of PDMS Surface," KR 10-1807407, transferred to H-Steel Co., Ltd., 7/25/2024
-8. "Manufacturing Method of Ultrathin Continuous Metal Film Using Surface Functionalization," KR 10-1672984, transferred to Moon-Ju Park, 11/27/2023
-9. "Dysprosium as a Crystalline Aligner in HfO<sub>2</sub> Thin Films by Atomic Layer Deposition," KR 10-2022-0164227 (application), with know-how on conductive coating equipment and process technology for SEM and TEM, transferred to CN1 Co., Ltd., 10/18/2023
-10. "Healing Method of Defect using Atomic Layer Deposition," KR 10-1568159, transferred to ADWIN Co., Ltd., 9/11/2023
-11. "Manufacturing Method of Nanowire using Atomic Layer Deposition," KR 10-1602628, transferred to Daon F&E Co., Ltd., 3/29/2023
-12. "3D Conductive Coating Method For Clear SEM Measurement," KR 10-1686386, transferred to ITechU Co., Ltd., 6/12/2018
+1. "Method for Modifying Hydrophobic Surfaces using Hydrophobic Ceramic Powders Having Core-shell Structure," KR 10-1860206, transferred to Traction (트랙션), 11/9/2026
+2. "Method for Modifying Surfaces Using Rare Earth Metal Oxide Solution Mixed with Binder," KR 10-2174483, transferred to Ecoreon Co., Ltd. (에코레온), 10/22/2026
+3. "Method for Modifying Surface of Substrate Using Rare Earth Oxide Thin Film," KR 10-1751619, transferred to Ecoreon Co., Ltd. (에코레온), 10/22/2026
+4. "Module for Generating Radical, Apparatus for Atomic Layer Deposition Using the Same, and Method for Atomic Layer Deposition," KR 10-3025138, and "Low Temperature Atomic Layer Deposition Method for Forming Ruthenium Thin Film and Semiconductor Device Using the Same," KR 10-2024-0056089 (application), transferred to CN1 Co., Ltd. (씨엔원), 7/31/2025
+5. "Fabrication Method of Conductive Fibers," KR 10-1846084, transferred to Hanil Corporation (한일코퍼레이션), 5/28/2025
+6. "Method for Forming Superhydrophobic Coating Layer using PDMS and Micropowders," KR 10-1871073, transferred to Pyocell Co., Ltd. (파이오셀), 9/13/2024
+7. "Method for Forming Hydrophobic Coating Layer using Structuralization of PDMS Surface," KR 10-1807407, transferred to H-Steel Co., Ltd. (에이치스틸), 7/25/2024
+8. "Manufacturing Method of Ultrathin Continuous Metal Film Using Surface Functionalization," KR 10-1672984, transferred to Moon-Ju Park (박문주), 11/27/2023
+9. "Dysprosium as a Crystalline Aligner in HfO<sub>2</sub> Thin Films by Atomic Layer Deposition," KR 10-2022-0164227 (application), with know-how on conductive coating equipment and process technology for SEM and TEM, transferred to CN1 Co., Ltd. (씨엔원), 10/18/2023
+10. "Healing Method of Defect using Atomic Layer Deposition," KR 10-1568159, transferred to ADWIN Co., Ltd. (애드윈), 9/11/2023
+11. "Manufacturing Method of Nanowire using Atomic Layer Deposition," KR 10-1602628, transferred to Daon F&E Co., Ltd. (다온에프앤이), 3/29/2023
+12. "3D Conductive Coating Method For Clear SEM Measurement," KR 10-1686386, transferred to ITechU Co., Ltd. (아이테크유), 6/12/2018
 
 ## Book Chapters & Proceedings
 
@@ -794,11 +794,41 @@ Prof. Lee’s current research focuses on bridging AI-driven materials synthesis
 
 ## Press
 
-1. “Electronic Textiles fabricated by Low Temperature Atomic Layer Deposition,” in The Kukmin Daily, Yonhap News, Kyeonggi Daily, Herald Economy, NSP News Agency, Maeil Daily, Daehak News, Bridge News,12/5/2016.
-2. “Defect Healing of Graphene by Galvanic Displacement Reaction for Transparent Electrode,” in YP News, The Electronic Times, Veritas Alpha, Energy & Economy Times, 4/20/2016.
-3. “Guest Editor for ACS Virtual Issue (Recent Advances in Atomic Layer Deposition),” in Aju Business Daily, Gukje News, Sport Kyunghyang, Bridge News, Asia Today, Kyeonggi Daily, Kyeongin Daily, 4/14/2016.
-4. "INU Department of Materials Science Engineering and Samsung Advanced Institute of Technology Publish Nano-Process Research in Nature Communications," in Daihan Economy, Sports Kyunghyang, eNews Today, Kiho Ilbo, 12/13/2022. [\[Link\]](https://sports.khan.co.kr/article/202212131335003)
-5. "Prof. Han-Bo-Ram Lee (INU) and Prof. Il-Kwon Oh (Ajou University) Transfer KRW 1.175 Billion in Semiconductor Research Equipment Technology," in Daihan Economy, Seoul Ilbo, Gyeonggi Domin Ilbo, INU News, 12/20/2023. [\[Link\]](https://www.inu.ac.kr/bbs/inu/2618/384381/artclView.do)
-6. "INU Team Publishes Ultra-Thin Insulating Film Technology for Next-Generation Semiconductors in ACS Nano," in Naewoeilbo, Jeonmae, Asia Ilbo, 2025. [\[Link\]](https://www.naewoeilbo.com/news/articleView.html?idxno=2367107)
-7. "INU Research Team's ALD Equipment and Process Technology Transferred to CN1, Opening a New Horizon in AI Computing Speed," in Naewoeilbo, Bridge Economy (Viva100), INU News, 9/25/2025. [\[Link 1\]](https://www.naewoeilbo.com/news/articleView.html?idxno=2197935) [\[Link 2\]](https://www.viva100.com/article/20250925501656)
-8. "INU Prof. Han-Bo-Ram Lee Research Team Publishes Next-Generation Semiconductor Ruthenium Interconnect Technology in JACS," in Gyeongin Newspaper, Gukje News, Newstown, Gyeonginmaeil, Korean Media News, Newsis, Golden Times, 6/10/2026. [\[Link\]](https://www.newsis.com/view/NISX20260610_0003663624)
+### Semiconductor Thin Films: Interconnects and Dielectrics
+
+1. "INU Team Publishes Ultra-Thin Insulating Film Technology for Next-Generation Semiconductors in ACS Nano," in Naewoeilbo, Jeonmae, Asia Ilbo, UNN (Korea University News), Consumer Times, Bridge Economy (Viva100), Gukje News, eNews Today, and others, 6/19/2026. [\[Link\]](https://www.naewoeilbo.com/news/articleView.html?idxno=2367107)
+2. "INU Prof. Han-Bo-Ram Lee Research Team Publishes Next-Generation Semiconductor Ruthenium Interconnect Technology in JACS," in Gyeongin Newspaper, Gukje News, Newstown, Kyeongin Maeil, Korean Media News, Newsis, Golden Times, Consumer Times, and others, 6/10/2026. [\[Link\]](https://www.newsis.com/view/NISX20260610_0003663624)
+3. "ALD of Ultrathin Ferroelectric HfZrO Films for Future Memory (ACS Nano)," in Consumer Times, Joongdo Ilbo, Incheon News, Kyosu Shinmun, Bridge Economy (Viva100), Break News, INU News, 2/11/2025. [\[Link\]](https://www.inu.ac.kr/bbs/inu/2594/401386/artclView.do)
+4. "INU Department of Materials Science Engineering and Samsung Advanced Institute of Technology Publish Nano-Process Research in Nature Communications," in Daihan Economy, Sports Kyunghyang, eNews Today, Kiho Ilbo, Consumer Times, Kyeongin Maeil, Break News, Bridge Economy (Viva100), and others, 12/13/2022. [\[Link\]](https://sports.khan.co.kr/article/202212131335003)
+5. "Atomic Level Deposition to Extend Moore's Law and Beyond," in EurekAlert!, 7/14/2022. [\[Link\]](https://www.eurekalert.org/news-releases/958921)
+
+### 2D Materials, Electronic Textiles and Energy
+
+6. "Electronic Textiles Fabricated by Low-Temperature Atomic Layer Deposition," in The Kukmin Daily, Yonhap News, Kyeonggi Ilbo, Herald Business, NSP News Agency, Maeil Ilbo, Daehak News, Bridge Economy (Viva100), and others, 12/5/2016. [\[Link\]](http://www.joongboo.com/?mod=news&act=articleView&idxno=1125537)
+7. "Defect Healing of Graphene by Galvanic Displacement Reaction for Transparent Electrode," in YP News, The Electronic Times, Veritas Alpha, Energy & Economy Times, 4/20/2016. [\[Link\]](http://www.etnews.com/20160421000217)
+8. "Graphene-Decorated V<sub>2</sub>O<sub>5</sub> Nanobelts for Supercapacitors (Scientific Reports)," in Kiho Ilbo, Money Today, Simin Ilbo, Aju Business Daily, Incheon Ilbo, Joongboo Ilbo, Kyonggi Sinmun, Gukje News, and others, 2/9/2015. [\[Link\]](http://www.gukjenews.com/news/articleView.html?idxno=204770)
+9. "Healing Graphene Line Defects by Atomic Layer Deposition, Published in Nature Communications," in Kyosu Shinmun, Simin Ilbo, Aju Business Daily, Kyeongin Ilbo, Incheon Ilbo, Kyonggi Sinmun, Gukje News, Kiho Ilbo, and others, 9/10/2014. [\[Link\]](http://www.incheonilbo.com/?mod=news&act=articleView&idxno=532077)
+
+### Technology Transfer and Commercialization
+
+10. "Selection for the IP Star Scientist Program," in News2Day, Consumer Times, UNN (Korea University News), Veritas Alpha, Korea NGO News, Bridge Economy (Viva100), 4/22/2026. [\[Link\]](https://www.news2day.co.kr/article/20260422500207)
+11. "INU Research Team's ALD Equipment and Process Technology Transferred to CN1, Opening a New Horizon in AI Computing Speed," in Naewoeilbo, Bridge Economy (Viva100), INU News, Incheon News, Consumer Times, Veritas Alpha, Incheon In, Kyosu Shinmun, and others, 9/25/2025. [\[Link 1\]](https://www.naewoeilbo.com/news/articleView.html?idxno=2197935) [\[Link 2\]](https://www.viva100.com/article/20250925501656)
+12. "Prof. Han-Bo-Ram Lee (INU) and Prof. Il-Kwon Oh (Ajou University) Transfer KRW 1.175 Billion in Semiconductor Research Equipment Technology," in Daihan Economy, Seoul Ilbo, Gyeonggi Domin Ilbo, INU News, Simin Ilbo, Consumer Times, Kyosu Shinmun, eNews Today, and others, 12/20/2023. [\[Link\]](https://www.inu.ac.kr/bbs/inu/2618/384381/artclView.do)
+
+### Editorial and Academic Activities
+
+13. "Academic Visit to Huazhong University of Science and Technology," in HUST School of MSE News, 5/23/2025. [\[Link\]](https://en-mse.hust.edu.cn/info/1006/2945.htm)
+14. "Appointment as Associate Editor of Chemistry of Materials," in Aju Business Daily, Bridge Economy (Viva100), Dong-A Edu, Gukje News, Kyeongin Ilbo, The Kukmin Daily, Maeil Ilbo, The Hankyoreh, and others, 12/22/2017. [\[Link\]](http://www.ajunews.com/view/20171226085431877)
+15. "Guest Editor for ACS Virtual Issue (Recent Advances in Atomic Layer Deposition)," in Aju Business Daily, Gukje News, Sports Kyunghyang, Bridge Economy (Viva100), Asia Today, Kyeonggi Ilbo, Kyeongin Ilbo, Joongboo Ilbo, 4/14/2016. [\[Link\]](http://www.viva100.com/main/view.php?key=20160415010003957)
+
+### Awards and Honors
+
+16. "Active Award from the Korean Institute of Electrical and Electronic Material Engineers," in Electric Times, 6/19/2025. [\[Link\]](https://www.electimes.com/news/articleView.html?idxno=356789)
+17. "Incheon Metropolitan City Science and Technology Award (Science Category)," in Movist, Kiho Ilbo, Kyeonggi Ilbo, Herald Business, 4/5/2018. [\[Link\]](http://www.kyeonggi.com/?mod=news&act=articleView&idxno=1462097)
+18. "Young Scientist Award, Korean Institute of Metals and Materials," in News1, Kyosu Shinmun, Money Today, Aju Business Daily, Simin Ilbo, Asia Today, Gukje News, Incheon Ilbo, and others, 5/6/2015. [\[Link\]](http://www.kyosu.net/news/articleView.html?idxno=30896)
+
+### Science Communication
+
+19. "Comments on Pseudoscience and Science Journalism," in KorMedi, K-Health, 11/21/2018. [\[Link\]](http://kormedi.com/?p=1257139)
+20. "Column: Pseudoscience Marketing Is Fake Marketing," in The Dong-A Ilbo, 7/26/2018.
+21. "Panelist on tvN's Science Talk Show about the Radon Mattress Case and Pseudoscience," in Top Star News, Gukje News, Kookje Shinmun, News Culture, MyDaily, iNews24, TV Daily, Seoul Economic Daily, 6/20/2018. [\[Link\]](http://www.gukjenews.com/news/articleView.html?idxno=944892)
